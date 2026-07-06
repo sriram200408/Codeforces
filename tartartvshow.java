@@ -29,5 +29,6 @@ public class tartartvshow {
 
             System.out.println(possible ? "YES" : "NO");
         }
+        sc.close();
     }
 }
